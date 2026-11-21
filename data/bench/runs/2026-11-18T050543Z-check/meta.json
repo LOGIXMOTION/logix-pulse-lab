@@ -1,0 +1,76 @@
+{
+ "signal": "check",
+ "role": "check",
+ "delta_phase": 895,
+ "peak_to_peak_v": 0.2,
+ "period_s": 0.09997596126629422,
+ "buffer_samples": 4096,
+ "excited_harmonics": [
+  1
+ ],
+ "notes": {},
+ "divider_ohms": [
+  100000.0,
+  100.0
+ ],
+ "expected_ratio": 0.000998851320980872,
+ "safety_check_ratio": 0.0009494799890382938,
+ "scope_unit": {
+  "driver": "PS2000 Linux Driver, 3.0.152.6217",
+  "hardware": "17",
+  "variant": "2205A",
+  "serial": "IV930/435",
+  "calibration_date": "01Apr21"
+ },
+ "strap": {
+  "captured_by": "app"
+ },
+ "channel_b": true,
+ "stages": [
+  {
+   "name": "quiet-before",
+   "set_at_monotonic_s": 246159.355401477,
+   "set_at_wall_s": 1794978345.117638,
+   "stored_interval_s": 0.001,
+   "ratio": null
+  },
+  {
+   "name": "safety-guard",
+   "set_at_monotonic_s": 246164.597691552,
+   "set_at_wall_s": 1794978350.359928,
+   "stored_interval_s": 0.001,
+   "ratio": null
+  },
+  {
+   "name": "safety-check",
+   "set_at_monotonic_s": 246168.840688208,
+   "set_at_wall_s": 1794978354.6029248,
+   "stored_interval_s": 0.001,
+   "ratio": 0.0009494799890382938
+  },
+  {
+   "name": "sine-10hz-0.2vpp",
+   "set_at_monotonic_s": 246173.083375799,
+   "set_at_wall_s": 1794978358.8456123,
+   "stored_interval_s": 0.001,
+   "ratio": null
+  },
+  {
+   "name": "sine-10hz-2.0vpp",
+   "set_at_monotonic_s": 246188.308285213,
+   "set_at_wall_s": 1794978374.0705216,
+   "stored_interval_s": 0.001,
+   "ratio": null
+  },
+  {
+   "name": "quiet-after",
+   "set_at_monotonic_s": 246203.533046576,
+   "set_at_wall_s": 1794978389.2952828,
+   "stored_interval_s": 0.001,
+   "ratio": null
+  }
+ ],
+ "note": "setup check, wires at the pod's snaps",
+ "tool_commit": "5d706cb",
+ "started_utc": "2026-11-18T050543Z"
+}

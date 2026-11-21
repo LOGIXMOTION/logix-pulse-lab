@@ -1,0 +1,67 @@
+{
+ "signal": "square",
+ "role": "validation",
+ "delta_phase": 2,
+ "peak_to_peak_v": 2.0,
+ "period_s": 44.73924266666667,
+ "buffer_samples": 4096,
+ "excited_harmonics": [],
+ "notes": {},
+ "divider_ohms": [
+  100000.0,
+  100.0
+ ],
+ "expected_ratio": 0.000998851320980872,
+ "safety_check_ratio": 0.0009605323157031117,
+ "scope_unit": {
+  "driver": "PS2000 Linux Driver, 3.0.152.6217",
+  "hardware": "17",
+  "variant": "2205A",
+  "serial": "IV930/435",
+  "calibration_date": "01Apr21"
+ },
+ "strap": {
+  "captured_by": "app"
+ },
+ "channel_b": true,
+ "stages": [
+  {
+   "name": "quiet-before",
+   "set_at_monotonic_s": 246490.837274332,
+   "set_at_wall_s": 1794978676.5995107,
+   "stored_interval_s": 0.001,
+   "ratio": null
+  },
+  {
+   "name": "safety-guard",
+   "set_at_monotonic_s": 246496.079442348,
+   "set_at_wall_s": 1794978681.8416789,
+   "stored_interval_s": 0.001,
+   "ratio": null
+  },
+  {
+   "name": "safety-check",
+   "set_at_monotonic_s": 246500.322322225,
+   "set_at_wall_s": 1794978686.084559,
+   "stored_interval_s": 0.001,
+   "ratio": 0.0009605323157031117
+  },
+  {
+   "name": "square",
+   "set_at_monotonic_s": 246504.564980291,
+   "set_at_wall_s": 1794978690.3272166,
+   "stored_interval_s": 0.001,
+   "ratio": null
+  },
+  {
+   "name": "quiet-after",
+   "set_at_monotonic_s": 246659.03524312,
+   "set_at_wall_s": 1794978844.7974796,
+   "stored_interval_s": 0.001,
+   "ratio": null
+  }
+ ],
+ "note": "short series, owner holding wires at the pod snaps",
+ "tool_commit": "5d706cb",
+ "started_utc": "2026-11-18T051115Z"
+}

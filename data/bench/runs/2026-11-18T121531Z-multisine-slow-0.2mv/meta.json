@@ -1,0 +1,93 @@
+{
+ "signal": "multisine-slow-0.2mv",
+ "role": "fit",
+ "delta_phase": 4,
+ "peak_to_peak_v": 0.2,
+ "period_s": 22.369621333333335,
+ "buffer_samples": 4096,
+ "excited_harmonics": [
+  1,
+  2,
+  3,
+  5,
+  7,
+  9,
+  11,
+  13,
+  15,
+  17,
+  19,
+  23,
+  27,
+  31,
+  37,
+  43,
+  51,
+  59,
+  69,
+  81,
+  95,
+  111,
+  131,
+  153,
+  179
+ ],
+ "notes": {},
+ "divider_ohms": [
+  100000.0,
+  100.0
+ ],
+ "expected_ratio": 0.000998851320980872,
+ "safety_check_ratio": 0.000952527485904795,
+ "scope_unit": {
+  "driver": "PS2000 Linux Driver, 3.0.152.6217",
+  "hardware": "17",
+  "variant": "2205A",
+  "serial": "IV930/435",
+  "calibration_date": "01Apr21"
+ },
+ "strap": {
+  "captured_by": "app"
+ },
+ "channel_b": true,
+ "stages": [
+  {
+   "name": "quiet-before",
+   "set_at_monotonic_s": 271947.689748506,
+   "set_at_wall_s": 1795004133.4519851,
+   "stored_interval_s": 0.001,
+   "ratio": null
+  },
+  {
+   "name": "safety-guard",
+   "set_at_monotonic_s": 271952.93195989,
+   "set_at_wall_s": 1795004138.6941965,
+   "stored_interval_s": 0.001,
+   "ratio": null
+  },
+  {
+   "name": "safety-check",
+   "set_at_monotonic_s": 271957.174628425,
+   "set_at_wall_s": 1795004142.9368649,
+   "stored_interval_s": 0.001,
+   "ratio": 0.000952527485904795
+  },
+  {
+   "name": "multisine-slow-0.2mv",
+   "set_at_monotonic_s": 271961.417240101,
+   "set_at_wall_s": 1795004147.1794765,
+   "stored_interval_s": 0.001,
+   "ratio": null
+  },
+  {
+   "name": "quiet-after",
+   "set_at_monotonic_s": 272250.060866037,
+   "set_at_wall_s": 1795004435.8231025,
+   "stored_interval_s": 0.001,
+   "ratio": null
+  }
+ ],
+ "note": "",
+ "tool_commit": "9ab0f31",
+ "started_utc": "2026-11-18T121531Z"
+}

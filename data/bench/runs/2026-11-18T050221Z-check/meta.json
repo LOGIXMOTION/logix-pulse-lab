@@ -1,0 +1,76 @@
+{
+ "signal": "check",
+ "role": "check",
+ "delta_phase": 895,
+ "peak_to_peak_v": 0.2,
+ "period_s": 0.09997596126629422,
+ "buffer_samples": 4096,
+ "excited_harmonics": [
+  1
+ ],
+ "notes": {},
+ "divider_ohms": [
+  100000.0,
+  100.0
+ ],
+ "expected_ratio": 0.000998851320980872,
+ "safety_check_ratio": 0.0009576257615258746,
+ "scope_unit": {
+  "driver": "PS2000 Linux Driver, 3.0.152.6217",
+  "hardware": "17",
+  "variant": "2205A",
+  "serial": "IV930/435",
+  "calibration_date": "01Apr21"
+ },
+ "strap": {
+  "captured_by": "app"
+ },
+ "channel_b": true,
+ "stages": [
+  {
+   "name": "quiet-before",
+   "set_at_monotonic_s": 245956.832545978,
+   "set_at_wall_s": 1794978142.5947824,
+   "stored_interval_s": 0.001,
+   "ratio": null
+  },
+  {
+   "name": "safety-guard",
+   "set_at_monotonic_s": 245962.074603581,
+   "set_at_wall_s": 1794978147.83684,
+   "stored_interval_s": 0.001,
+   "ratio": null
+  },
+  {
+   "name": "safety-check",
+   "set_at_monotonic_s": 245966.317531224,
+   "set_at_wall_s": 1794978152.0797675,
+   "stored_interval_s": 0.001,
+   "ratio": 0.0009576257615258746
+  },
+  {
+   "name": "sine-10hz-0.2vpp",
+   "set_at_monotonic_s": 245970.56012094,
+   "set_at_wall_s": 1794978156.3223572,
+   "stored_interval_s": 0.001,
+   "ratio": null
+  },
+  {
+   "name": "sine-10hz-2.0vpp",
+   "set_at_monotonic_s": 245985.784959983,
+   "set_at_wall_s": 1794978171.5471964,
+   "stored_interval_s": 0.001,
+   "ratio": null
+  },
+  {
+   "name": "quiet-after",
+   "set_at_monotonic_s": 246001.009837403,
+   "set_at_wall_s": 1794978186.7720737,
+   "stored_interval_s": 0.001,
+   "ratio": null
+  }
+ ],
+ "note": "setup check after contacts redone 06:01",
+ "tool_commit": "4b7f5ed",
+ "started_utc": "2026-11-18T050221Z"
+}
