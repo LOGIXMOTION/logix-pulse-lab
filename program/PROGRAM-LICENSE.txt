@@ -1,0 +1,36 @@
+Logix Pulse Lab - terms of use (DRAFT)
+
+Copyright (c) 2026 Aneesh Prasobhan and LOGIXMOTION. All rights not granted
+below are reserved. Contact: Aneesh Prasobhan <aneesh@logixmotion.com>.
+
+1. Free to use. You may download Logix Pulse Lab and run it, free of
+   charge, on as many computers as you like, for research, teaching and
+   evaluation. You may pass on unchanged copies of the downloaded archives,
+   free of charge, with this text.
+
+2. Research use only. Not a medical device. Logix Pulse Lab is software for
+   research. It is not a medical device and is not certified, cleared or
+   approved as one anywhere. Do not use it, or anything it shows, to
+   diagnose, treat, monitor, prevent or rule out any disease or condition, or
+   to make any decision about a person's health or care.
+
+3. No warranty. The program is provided "as is", without warranty of any
+   kind, express or implied, including any warranty that it is correct, fit
+   for a particular purpose or free of errors. You use it and its results at
+   your own risk and are responsible for checking them.
+
+4. Limitation of liability. To the extent the applicable law permits,
+   LOGIXMOTION and the author are not liable for any damage arising from the
+   use of the program or of its results.
+
+5. Your data stay with you. The program analyses files on your computer and
+   serves its screen to a browser on the same computer; it sends nothing to
+   any other address.
+
+6. Third-party components. The program contains open-source components
+   (the Go standard library, three Go modules and the Svelte runtime, among
+   others). Their licences, reproduced in THIRD-PARTY-NOTICES.txt, apply to
+   them and are not limited by this text.
+
+7. The bundled example. The example's Polar H10 recording is the author's
+   own recording of himself; the example's other files are synthetic.

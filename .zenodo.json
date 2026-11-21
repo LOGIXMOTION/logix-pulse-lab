@@ -1,0 +1,40 @@
+{
+  "upload_type": "dataset",
+  "title": "Logix Pulse: data and figure scripts of the methods paper 'How Logix Pulse analyses a Polar H10 recording'",
+  "description": "<p>Data and scripts behind the paper <em>How Logix Pulse analyses a Polar H10 recording: every step, the strap's built-in filter, and what the results can support</em> (Aneesh Prasobhan, LOGIXMOTION, 21 November 2026): the author's own Polar H10 recordings, the bench recordings of the strap-filter measurement, the benchmark record of 20 November 2026, the tables behind the paper's figures and the scripts that produce them.</p><p>Data under CC BY 4.0, scripts under MIT; numbers and excerpts from public data sets keep their own licences (see DATA-SOURCES.md). Research use only; not a medical device.</p>",
+  "creators": [
+    {
+      "name": "Prasobhan, Aneesh",
+      "affiliation": "LOGIXMOTION"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Prasobhan, Aneesh",
+      "affiliation": "LOGIXMOTION",
+      "type": "RightsHolder"
+    },
+    {
+      "name": "LOGIXMOTION",
+      "type": "RightsHolder"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "Polar H10",
+    "electrocardiogram",
+    "heart rate variability",
+    "DFA alpha1",
+    "breathing rate",
+    "high-pass filter"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/LOGIXMOTION/logix-pulse-lab",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Copyright 2026 Aneesh Prasobhan and LOGIXMOTION. Data under CC BY 4.0 (LICENSE-DATA); the scripts in scripts/ under the MIT licence (LICENSE-SCRIPTS). Contact: aneesh@logixmotion.com."
+}
