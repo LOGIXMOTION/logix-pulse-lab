@@ -4,7 +4,7 @@ This repository holds the data and scripts behind the paper
 
 > Aneesh Prasobhan. *How Logix Pulse analyses a Polar H10 recording: every
 > step, the strap's built-in filter, and what the results can support.*
-> LOGIXMOTION, 21 November 2026. (`paper/logix-pulse-methods.pdf`)
+> LOGIXMOTION. Version 2, 24 November 2026. (`paper/logix-pulse-methods.pdf`)
 
 The paper specifies, with every equation and parameter, the analysis that the
 Logix Pulse app (free, Android) applies to the ECG and acceleration of the
@@ -14,14 +14,20 @@ repository publishes the author's own H10 recordings, the bench recordings,
 the benchmark record behind every validation figure, the data behind each
 figure and the scripts that produce them.
 
+Version 2 of the paper (24 November 2026) describes server version 0.13.0,
+which shows no QT and no QTc for a recording whose single beats disagree; its
+second page lists what changed. Version 1 (21 November 2026) stays in this
+repository's history:
+https://github.com/LOGIXMOTION/logix-pulse-lab/blob/fbceb404b891d5b275516a56ce5740e694811690/paper/logix-pulse-methods.pdf
+
 ## Contents
 
 | Folder or file | What it holds |
 |---|---|
-| `paper/` | the paper (PDF, 43 pages) |
+| `paper/` | the paper (PDF, version 2, 46 pages) |
 | `data/recordings/` | the author's own Polar H10 recordings (ECG, the strap's beat intervals, accelerometer): short rest and exercise test recordings, two paced-breathing recordings and one exercise ramp; see its `README.md` |
 | `data/bench/` | the bench recordings of the strap-filter measurement (18 November 2026): the strap's recordings of a signal generator and the generator's and oscilloscope's records; see its `README.md` |
-| `data/benchmarks/` | `benchmark-record-2026-11-20.json`, the benchmark run every validation figure quotes |
+| `data/benchmarks/` | `benchmark-record-2026-11-24.json`, the benchmark run every validation figure of version 2 quotes, and `benchmark-record-2026-11-20.json`, the run version 1 quoted |
 | `data/figures/` | the tables the paper's figures are drawn from |
 | `scripts/figures/` | the scripts that write those tables or print the paper's controls; the four Python scripts run on this repository (one also needs the public ACTES data set), see its `README.md` |
 | `program/` | about Logix Pulse Lab, the program that runs the analysis on your own recordings (downloads on the Releases page) |

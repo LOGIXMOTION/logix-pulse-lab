@@ -1,7 +1,7 @@
 {
   "upload_type": "dataset",
   "title": "Logix Pulse: data and figure scripts of the methods paper 'How Logix Pulse analyses a Polar H10 recording'",
-  "description": "<p>Data and scripts behind the paper <em>How Logix Pulse analyses a Polar H10 recording: every step, the strap's built-in filter, and what the results can support</em> (Aneesh Prasobhan, LOGIXMOTION, 21 November 2026): the author's own Polar H10 recordings, the bench recordings of the strap-filter measurement, the benchmark record of 20 November 2026, the tables behind the paper's figures and the scripts that produce them.</p><p>Data under CC BY 4.0, scripts under MIT; numbers and excerpts from public data sets keep their own licences (see DATA-SOURCES.md). Research use only; not a medical device.</p>",
+  "description": "<p>Data and scripts behind the paper <em>How Logix Pulse analyses a Polar H10 recording: every step, the strap's built-in filter, and what the results can support</em> (Aneesh Prasobhan, LOGIXMOTION, version 2, 24 November 2026): the author's own Polar H10 recordings, the bench recordings of the strap-filter measurement, the benchmark records of 24 and 20 November 2026, the tables behind the paper's figures and the scripts that produce them.</p><p>Data under CC BY 4.0, scripts under MIT; numbers and excerpts from public data sets keep their own licences (see DATA-SOURCES.md). Research use only; not a medical device.</p>",
   "creators": [
     {
       "name": "Prasobhan, Aneesh",

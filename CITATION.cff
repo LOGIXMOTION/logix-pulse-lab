@@ -3,7 +3,7 @@ cff-version: 1.2.0
 message: "If you use these data or scripts, please cite the paper and this repository as below, and the public data sets named in DATA-SOURCES.md. Copyright 2026 Aneesh Prasobhan and LOGIXMOTION."
 type: dataset
 title: "Logix Pulse: data and figure scripts of the methods paper 'How Logix Pulse analyses a Polar H10 recording'"
-abstract: "The author's own Polar H10 recordings, the bench recordings of the strap-filter measurement, the benchmark record of 20 November 2026, the tables behind the paper's figures and the scripts that produce them."
+abstract: "The author's own Polar H10 recordings, the bench recordings of the strap-filter measurement, the benchmark records of 24 and 20 November 2026, the tables behind the paper's figures and the scripts that produce them."
 authors:
   - family-names: Prasobhan
     given-names: Aneesh
