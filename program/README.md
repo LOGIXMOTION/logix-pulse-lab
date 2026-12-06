@@ -3,7 +3,7 @@
 Logix Pulse Lab (working name) runs the Logix Pulse analysis on your own
 recordings: Polar H10 recordings in the Logix Pulse app's format and
 recordings of other ECG and beat-interval recorders, compared with your
-reference values and gas-analyser files. Version 0.2.0-rc2 runs the analysis
+reference values and gas-analyser files. Version 0.2.0-rc3 runs the analysis
 code of server commit 6658d31 (0.15.0-6658d31), the analysis the Logix Pulse
 app runs on the phone. It serves its screen to a browser on the same computer
 and contacts no other address. Every result lists where its run departs from

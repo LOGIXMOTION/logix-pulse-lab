@@ -1,4 +1,4 @@
-THIRD-PARTY NOTICES for Logix Pulse Lab 0.2.0-rc2 (DRAFT)
+THIRD-PARTY NOTICES for Logix Pulse Lab 0.2.0-rc3 (DRAFT)
 
 The program's downloads (the six zips on the Releases page) each contain the
 Go program (the Windows zips in two variants, pulse-lab.exe and
